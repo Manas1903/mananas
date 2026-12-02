@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" role="img" aria-label="Mananas smiling banana logo">
+  <style>
+    .body { animation: bob 3.2s ease-in-out infinite; transform-origin: 110px 110px; }
+    .stem { animation: sway 4s ease-in-out infinite; transform-origin: 64px 36px; }
+    .eye { animation: blinkeye 4.5s ease-in-out infinite; transform-origin: center; }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    @keyframes sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+    @keyframes blinkeye { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+  </style>
+  <g class="body" transform="translate(10, 5)">
+    <path d="M62 34 C34 118 96 190 176 126 C132 138 100 100 96 48 Z" fill="#ffd23f" stroke="#e0a800" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M70 62 C58 118 98 164 150 140" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+    <g class="stem">
+      <path d="M56 40 L60 14 L76 16 L72 46 Z" fill="#7a5530" stroke="#5a3d20" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <circle cx="176" cy="126" r="6" fill="#5a3d20"/>
+    <ellipse class="eye" cx="88" cy="112" rx="5.5" ry="7.5" fill="#1b2340"/>
+    <ellipse class="eye" cx="110" cy="108" rx="5.5" ry="7.5" fill="#1b2340"/>
+    <circle cx="90" cy="109" r="2" fill="#ffffff"/>
+    <circle cx="112" cy="105" r="2" fill="#ffffff"/>
+    <ellipse cx="76" cy="126" rx="8" ry="5" fill="#ff8fa3" opacity="0.8"/>
+    <ellipse cx="124" cy="120" rx="8" ry="5" fill="#ff8fa3" opacity="0.8"/>
+    <path d="M91 126 Q100 138 112 124" fill="none" stroke="#1b2340" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

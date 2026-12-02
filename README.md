@@ -1,6 +1,17 @@
-# mananas
+<div align="center">
+  <img src="docs/assets/mananas-hero.svg" alt="Mananas smiling banana logo" width="160">
+  <h1>man<em>anas</em></h1>
+  <p><strong>Everything in our Claude Code setup in one repo: skills, agents, plugins, a Kafka safety hook, and a monthly check against upstream.</strong></p>
 
-Everything in our Claude Code setup in one repo: skills, agents, plugins, a Kafka safety hook, and a monthly check against the upstream projects we copied from.
+  <p>
+    <img src="https://img.shields.io/badge/Skills-53-ffd23f?style=for-the-badge&labelColor=1d1d1d" alt="53 Skills">
+    <img src="https://img.shields.io/badge/Agents-18-e8382b?style=for-the-badge&labelColor=1d1d1d" alt="18 Agents">
+    <img src="https://img.shields.io/badge/Plugins-10-ffd23f?style=for-the-badge&labelColor=1d1d1d" alt="10 Plugins">
+    <img src="https://img.shields.io/badge/Brands-84-e8382b?style=for-the-badge&labelColor=1d1d1d" alt="84 Brands">
+    <img src="https://img.shields.io/badge/Hook-kafka--guard-ffd23f?style=for-the-badge&labelColor=1d1d1d" alt="kafka-guard">
+    <img src="https://img.shields.io/badge/LSP-gopls-e8382b?style=for-the-badge&labelColor=1d1d1d" alt="gopls">
+  </p>
+</div>
 
 Internal only. It describes internal workflows (Airflow, Kafka, tracking) and the hostnames, accounts and paths are placeholders, but keep it in a **private** repo owned by the company, never public and never a personal account.
 
@@ -10,12 +21,30 @@ A one-page tour you can open in a browser: [docs/showcase.html](docs/showcase.ht
 
 ### In motion
 
-A few quick previews from the bundled plugins. Open the [interactive showcase](docs/showcase.html) for the full searchable catalog.
+Live previews from the bundled plugins (`filetree` & `flightdeck`). Open the [interactive showcase](docs/showcase.html) for the full searchable catalog.
 
 <p align="center">
   <a href="plugins/filetree/docs/media/live-updates.gif"><img src="plugins/filetree/docs/media/live-updates.gif" alt="Filetree updating as an agent works" width="32%"></a>
   <a href="plugins/filetree/docs/media/preview-media.gif"><img src="plugins/filetree/docs/media/preview-media.gif" alt="Filetree previewing media" width="32%"></a>
   <a href="plugins/flightdeck/docs/media/demo.gif"><img src="plugins/flightdeck/docs/media/demo.gif" alt="Flightdeck live agent dashboard" width="32%"></a>
+</p>
+<p align="center">
+  <a href="plugins/filetree/media/filetree-shimmer.gif"><img src="plugins/filetree/media/filetree-shimmer.gif" alt="Filetree shimmer" width="32%"></a>
+  <a href="plugins/filetree/media/filetree-diff.gif"><img src="plugins/filetree/media/filetree-diff.gif" alt="Filetree diff view" width="32%"></a>
+  <a href="plugins/filetree/docs/media/treemap.gif"><img src="plugins/filetree/docs/media/treemap.gif" alt="Filetree treemap" width="32%"></a>
+</p>
+
+### Visual highlights & logos
+
+<p align="center">
+  <img src="plugins/ponytail/assets/logo-dark.svg" alt="Ponytail logo" height="44">
+</p>
+
+<p align="center">
+  <a href="plugins/ponytail/assets/v5/hero.jpg"><img src="plugins/ponytail/assets/v5/hero.jpg" alt="Ponytail hero" width="24%"></a>
+  <a href="plugins/ponytail/assets/v5/beforeafter.png"><img src="plugins/ponytail/assets/v5/beforeafter.png" alt="Ponytail before and after" width="24%"></a>
+  <a href="plugins/ponytail/assets/v5/audit.png"><img src="plugins/ponytail/assets/v5/audit.png" alt="Ponytail audit" width="24%"></a>
+  <a href="plugins/ponytail/assets/v5/chart.png"><img src="plugins/ponytail/assets/v5/chart.png" alt="Ponytail benchmark chart" width="24%"></a>
 </p>
 
 
@@ -281,6 +310,10 @@ The nine separate plugins install the same way (`/plugin install ponytail@manana
 | Test a business idea (board, CFO, pricing, 100-buyer panel) | `mananas:founder-board` and the other `founder-*` skills |
 
 ## Staying up to date
+
+| 1. Fetch | 2. Diff | 3. Review | 4. Merge |
+|---|---|---|---|
+| Download upstream repos from GitHub | Compare against local copies | Inspect hooks & MCP config changes | Apply updates with `--apply` |
 
 `scripts/sync-upstream.py` downloads each upstream repo straight from GitHub, compares files, and reports what changed. Run it about every 30 days and review the result before merging: plugins carry hooks and MCP config that run on everyone's machine. How it works, how to schedule it, and the rules for tracked copies: [docs/UPDATING.md](docs/UPDATING.md).
 
