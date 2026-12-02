@@ -1,0 +1,856 @@
+{
+  "items": [
+    {
+      "path": "plugins/mananas/skills/grilling",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/productivity/grilling",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/grill-me",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/productivity/grill-me",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/to-questionnaire",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/productivity/to-questionnaire",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/writing-for-agents",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/productivity/writing-for-agents",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/grill-with-docs",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/grill-with-docs",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/domain-modeling",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/domain-modeling",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/pr",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/pr",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/setup-matt-pocock-skills",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/setup-matt-pocock-skills",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/research",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/research",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/tdd",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/tdd",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/to-spec",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/to-spec",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/to-tickets",
+      "repo": "mattpocock/skills",
+      "subpath": "skills/engineering/to-tickets",
+      "synced": "49dd158d1076134a641b33efb035946536778336",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/in-your-own-words",
+      "repo": "cursor/plugins",
+      "subpath": "pstack/skills/in-your-own-words",
+      "synced": "398a4386fc824cb5e5aa538b156fccc93c73857a",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/ketchup",
+      "repo": "cursor/plugins",
+      "subpath": "pstack/skills/ketchup",
+      "synced": "398a4386fc824cb5e5aa538b156fccc93c73857a",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/why",
+      "repo": "cursor/plugins",
+      "subpath": "pstack/skills/why",
+      "synced": "398a4386fc824cb5e5aa538b156fccc93c73857a",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/how",
+      "repo": "cursor/plugins",
+      "subpath": "pstack/skills/how",
+      "synced": "398a4386fc824cb5e5aa538b156fccc93c73857a",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/bro",
+      "repo": "cursor/plugins",
+      "subpath": "pstack/skills/bro",
+      "synced": "398a4386fc824cb5e5aa538b156fccc93c73857a",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/caveman",
+      "repo": "JuliusBrussee/caveman",
+      "subpath": "",
+      "synced": "84cc3c14fa1e10182adaced856e003406ccd250d"
+    },
+    {
+      "path": "plugins/ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "subpath": "",
+      "synced": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+    },
+    {
+      "path": "plugins/remember",
+      "repo": "Digital-Process-Tools/claude-remember",
+      "subpath": "",
+      "synced": "ccd45061ee4b0dcf0a8245ca1d344ab61d4e110b"
+    },
+    {
+      "path": "plugins/datadog",
+      "repo": "datadog-labs/claude-code-plugin",
+      "subpath": "",
+      "synced": "a1603119c813f528b2d925a0ccadd73bf930550b"
+    },
+    {
+      "path": "plugins/prismantis",
+      "repo": "NahumLitvin/prismantis",
+      "subpath": "",
+      "synced": "03bb7ec6bdab1c03613dd32877d5681f36f5609d"
+    },
+    {
+      "path": "plugins/flightdeck",
+      "repo": "scasella/claude-flightdeck",
+      "subpath": "",
+      "synced": "f9c3c5230775109de4bd08c5c7a42112a6a2a885"
+    },
+    {
+      "path": "plugins/filetree",
+      "repo": "data-goblin/filetree",
+      "subpath": "",
+      "synced": "6bc23f6d824242bea16e53e097051bfa8bcd34a2"
+    },
+    {
+      "path": "plugins/image-view",
+      "repo": "jarrodwatts/claude-image-view",
+      "subpath": "",
+      "synced": "370b8e7bc0708bebe9762e63534f7ca18bc3e802"
+    },
+    {
+      "path": "plugins/prompt-rail",
+      "repo": "oikon48/prompt-rail",
+      "subpath": "",
+      "synced": "933ab7345446cfb86e81e12e31850c4278d50d3f"
+    },
+    {
+      "path": "plugins/mananas/skills/egm-bootstrap",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-bootstrap",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-brainstorm",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-brainstorm",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-draft",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-draft",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-drift-report",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-drift-report",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-lite",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-lite",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-resolve",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-resolve",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-review",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-review",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/egm-review-loop",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "skills/egm-review-loop",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ],
+        [
+          "\\.\\./\\.\\./(docs|resources)/",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1/"
+        ],
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/egm/agents",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "agents",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/egm/docs",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "docs",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/egm/resources",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": "resources",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/egm/claude-agents",
+      "repo": "google/elephant-goldfish-model",
+      "subpath": ".claude-plugin/agents",
+      "synced": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+      "rewrite": [
+        [
+          "\\$\\{CLAUDE_PLUGIN_ROOT\\}/(agents|docs|resources)\\b",
+          "${CLAUDE_PLUGIN_ROOT}/vendor/egm/\\1"
+        ],
+        [
+          "\\begm:egm-",
+          "mananas:egm-"
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/brag",
+      "repo": "latent-spaces/brag",
+      "subpath": "skills/brag",
+      "synced": "06379432a9243c951dfcc051153be18d2d261044",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/brag-slim",
+      "repo": "latent-spaces/brag",
+      "subpath": "skills/brag-slim",
+      "synced": "06379432a9243c951dfcc051153be18d2d261044",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/pr-review-toolkit/agents",
+      "repo": "anthropics/claude-plugins-official",
+      "subpath": "plugins/pr-review-toolkit/agents",
+      "synced": "9555ab2ea7f859f614e6302923fc9a4b559c3f99",
+      "rewrite": [
+        [
+          "\\bpr-review-toolkit:",
+          "mananas:"
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/pr-review-toolkit/commands",
+      "repo": "anthropics/claude-plugins-official",
+      "subpath": "plugins/pr-review-toolkit/commands",
+      "synced": "9555ab2ea7f859f614e6302923fc9a4b559c3f99",
+      "rewrite": [
+        [
+          "\\bpr-review-toolkit:",
+          "mananas:"
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-board",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-board",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-brand",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-brand",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-cfo",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-cfo",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-competitors",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-competitors",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-consumer",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-consumer",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-launch",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-launch",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-marketing",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-marketing",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-offer",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-offer",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-ops",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-ops",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-plan",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-plan",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/skills/founder-pricing",
+      "repo": "Jakeschincariol/founder-skill",
+      "subpath": "skills/founder-pricing",
+      "synced": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+      "rewrite": [
+        [
+          "(?<![\\w:/.\\-])/(reverse\\-engineer\\-anything|setup\\-matt\\-pocock\\-skills|founder\\-competitors|writing\\-for\\-agents|founder\\-marketing|in\\-your\\-own\\-words|to\\-questionnaire|google\\-workspace|founder\\-consumer|egm\\-drift\\-report|domain\\-modeling|egm\\-review\\-loop|grill\\-with\\-docs|founder\\-pricing|designcritique|founder\\-launch|egm\\-brainstorm|import\\-memory|skill\\-creator|founder\\-brand|egm\\-bootstrap|founder\\-offer|founder\\-board|founder\\-plan|founder\\-ops|kafka\\-watch|egm\\-resolve|founder\\-cfo|egm\\-review|to\\-tickets|egm\\-draft|design\\-md|brag\\-slim|egm\\-lite|research|grill\\-me|grilling|ketchup|morning|airflow|to\\-spec|gitlab|xlsx|pptx|docx|docs|brag|why|bro|pdf|tdd|how|pr)(?![\\w\\-/])",
+          "/mananas:\\1"
+        ],
+        [
+          "\"(grilling|domain-modeling)\"",
+          "\"mananas:\\1\""
+        ]
+      ]
+    },
+    {
+      "path": "plugins/mananas/vendor/design-md",
+      "repo": "VoltAgent/awesome-design-md",
+      "subpath": "design-md",
+      "synced": "fcc70284932276d085f01ef9f83edde90b1258cb"
+    }
+  ]
+}

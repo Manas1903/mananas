@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mananas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: playful showcase. Banana hero with a live terminal, two tabs (mananas / others), tap-to-copy cards.
+   Palette "Tomato": banana yellow and tomato red on white and near-black. */
+:root{
+  --bg:#ffffff; --panel:#fafafa; --ink:#1d1d1d; --muted:#6d6d6d; --line:#e8e8e8; --btn-fg:#ffffff;
+  --yellow:#ffd23f; --yellow-d:#e0a800; --leaf:#e8382b; --leaf-d:#b82219; --leaf-soft:#fde4e1; --sun-soft:#ffec99;
+  --pink:#ff8fa3; --term:#1d1d1d; --term-fg:#ffe1de; --term-dim:#b89a97;
+  --display:"Fredoka","Trebuchet MS",system-ui,sans-serif; --sans:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141414; --panel:#1d1d1d; --ink:#f5f5f5; --muted:#a8a8a8; --line:#2c2c2c; --btn-fg:#141414;
+  --yellow:#ffd84d; --yellow-d:#f0b400; --leaf:#ff6a5e; --leaf-d:#d9443a; --leaf-soft:#3a1c1a; --sun-soft:#40350f;
+  --term:#0a0a0a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141414; --panel:#1d1d1d; --ink:#f5f5f5; --muted:#a8a8a8; --line:#2c2c2c; --btn-fg:#141414;
+  --yellow:#ffd84d; --yellow-d:#f0b400; --leaf:#ff6a5e; --leaf-d:#d9443a; --leaf-soft:#3a1c1a; --sun-soft:#40350f;
+  --term:#0a0a0a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 72px}
+main{max-width:1020px;margin:0 auto}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:2px;border-radius:8px}
+
+/* tabs */
+.tabs{display:inline-flex;gap:4px;background:var(--panel);border:2px solid var(--line);border-radius:99px;padding:4px;margin-bottom:18px}
+.tab{border:0;background:none;font:600 1rem var(--display);padding:8px 22px;border-radius:99px;cursor:pointer;color:var(--muted)}
+.tab[aria-selected="true"]{background:var(--yellow);color:#1b2340}
+.tab:not([aria-selected="true"]):hover{background:var(--leaf-soft);color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:200px 1fr;gap:12px 28px;align-items:center;margin-bottom:22px}
+.fruit{position:relative;justify-self:center;cursor:pointer;background:none;border:0;padding:0}
+.fruit svg{width:190px;height:auto;display:block;overflow:visible}
+.say{position:absolute;left:50%;top:-6px;transform:translateX(-50%);background:var(--panel);border:2px solid var(--ink);border-radius:14px;padding:3px 10px;font:600 .8rem var(--display);white-space:nowrap;box-shadow:0 3px 0 var(--ink)}
+.say[hidden]{display:none}
+h1{font:600 clamp(2.4rem,7vw,3.6rem)/1 var(--display);margin:0 0 6px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--leaf)}
+.tag{font-size:1.1rem;color:var(--muted);margin:0 0 14px;max-width:46ch;text-wrap:balance}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:6px 14px;text-align:center;min-width:84px}
+.stat b{display:block;font:600 1.6rem/1.1 var(--display);color:var(--leaf);font-variant-numeric:tabular-nums}
+.stat span{font-size:.78rem;color:var(--muted)}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+
+/* terminal */
+.term{background:var(--term);color:var(--term-fg);border-radius:14px;padding:12px 16px 14px;font:500 .92rem/1.6 var(--mono);margin-bottom:18px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.dots{display:flex;gap:6px;margin-bottom:8px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--pink)}.dots i:nth-child(2){background:var(--yellow)}.dots i:nth-child(3){background:var(--leaf)}
+.term .cmd{min-height:1.6em;overflow-wrap:anywhere}
+.term .cmd::after{content:"";display:inline-block;width:.6ch;height:1.05em;background:var(--term-fg);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
+.term .out{color:var(--term-dim);min-height:3.2em;font-size:.84rem}
+
+/* install */
+.install{background:var(--sun-soft);border:2px dashed var(--yellow-d);border-radius:16px;padding:14px 16px;margin-bottom:26px}
+.install h2{font:600 1.1rem var(--display);margin:0 0 8px}
+.copyline{display:flex;gap:8px;align-items:center;background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:6px 6px 6px 12px;margin-top:6px}
+.copyline code{font:500 .84rem var(--mono);flex:1;min-width:0;overflow-x:auto;white-space:nowrap}
+.btn{border:0;background:var(--leaf);color:var(--btn-fg);font:600 .85rem var(--display);padding:7px 14px;border-radius:99px;cursor:pointer;box-shadow:0 3px 0 var(--leaf-d);flex:none}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--leaf-d)}
+.fine{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+
+/* filters + search */
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0}
+.chip{border:2px solid var(--line);background:var(--panel);border-radius:99px;padding:5px 12px;font:600 .88rem var(--display);cursor:pointer}
+.chip small{font:600 .72rem var(--mono);color:var(--muted);margin-left:4px}
+.chip[aria-pressed="true"]{background:var(--leaf);border-color:var(--leaf-d);color:var(--btn-fg)}
+.chip[aria-pressed="true"] small{color:inherit;opacity:.8}
+.chip:hover{border-color:var(--leaf)}
+.search{flex:0 1 220px;min-width:140px;font:inherit;padding:7px 14px;border:2px solid var(--line);border-radius:99px;background:var(--panel);color:var(--ink)}
+.blurb{color:var(--muted);margin:0 0 12px;min-height:1.5em}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{position:relative;text-align:left;background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:12px 14px 14px;cursor:pointer;min-width:0;display:flex;flex-direction:column;gap:6px;animation:rise .35s ease both;animation-delay:calc(var(--i,0)*18ms)}
+.card:hover{border-color:var(--leaf);transform:translateY(-3px) rotate(-.4deg);box-shadow:0 6px 0 var(--leaf-soft)}
+.card.copied{animation:pop .45s cubic-bezier(.3,1.6,.5,1) both;border-color:var(--yellow-d)}
+.card .n{font:500 .84rem var(--mono);color:var(--leaf-d);overflow-wrap:anywhere}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .n{color:var(--leaf)}}
+:root[data-theme="dark"] .card .n{color:var(--leaf)}
+.card p{margin:0;font-size:.93rem}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.b{font:600 .7rem var(--sans);padding:2px 9px;border-radius:99px;background:var(--leaf-soft);color:var(--leaf-d)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .b{color:var(--leaf)}}
+:root[data-theme="dark"] .b{color:var(--leaf)}
+.b.m{background:var(--sun-soft);color:#7a5200}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .b.m{color:var(--yellow)}}
+:root[data-theme="dark"] .b.m{color:var(--yellow)}
+.hint{position:absolute;right:12px;top:12px;font:600 .68rem var(--display);color:var(--muted);opacity:.0;transition:opacity .15s}
+.card:hover .hint,.card:focus-visible .hint{opacity:1}
+.empty{padding:26px;text-align:center;color:var(--muted);grid-column:1/-1}
+
+/* freshness flow */
+.fresh{margin-top:34px;background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:16px}
+.fresh h2{font:600 1.15rem var(--display);margin:0 0 4px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px;position:relative}
+.step{background:var(--leaf-soft);border-radius:12px;padding:10px 12px;font-size:.88rem;position:relative}
+.step b{display:block;font:600 .95rem var(--display)}
+.step:nth-child(1) .dot{animation-delay:0s}.step:nth-child(2) .dot{animation-delay:.6s}.step:nth-child(3) .dot{animation-delay:1.2s}.step:nth-child(4) .dot{animation-delay:1.8s}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--leaf);margin-right:6px;animation:pulse 2.4s ease-in-out infinite}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);font:600 .9rem var(--display);padding:9px 18px;border-radius:99px;z-index:20;max-width:calc(100% - 32px);overflow-wrap:anywhere}
+.toast[hidden]{display:none}
+
+/* animation */
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes blinkeye{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes rise{from{transform:translateY(8px)}to{transform:none}}
+@keyframes pop{0%{transform:scale(.88)}100%{transform:scale(1)}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.5);opacity:1}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+.fruit svg .body{animation:bob 3.2s ease-in-out infinite;transform-origin:50% 100%}
+.fruit svg .stem{animation:sway 4s ease-in-out infinite;transform-origin:66px 40px}
+.fruit svg .eye{animation:blinkeye 4.5s infinite;transform-box:fill-box;transform-origin:center}
+.fruit.shake svg{animation:wiggle .5s ease}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:640px){.hero{grid-template-columns:1fr;text-align:center}.stats{justify-content:center}.tag{margin-inline:auto}.steps{grid-template-columns:1fr 1fr}.search{flex-basis:100%}}
+</style>
+
+<main>
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" id="t-mananas" aria-selected="true" data-tab="mananas">mananas</button>
+    <button class="tab" role="tab" id="t-others" aria-selected="false" data-tab="others">Others</button>
+  </div>
+
+  <!-- ============ MANANAS TAB ============ -->
+  <div id="p-mananas" role="tabpanel" aria-labelledby="t-mananas">
+    <section class="hero">
+      <button class="fruit" id="fruit" aria-label="Poke the banana">
+        <span class="say" id="say" hidden></span>
+        <svg viewBox="0 0 200 190" role="img" aria-label="A smiling banana">
+          <g class="body">
+            <path d="M62 34 C34 118 96 190 176 126 C132 138 100 100 96 48 Z" fill="var(--yellow)" stroke="var(--yellow-d)" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M70 62 C58 118 98 164 150 140" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+            <g class="stem"><path d="M56 40 L60 14 L76 16 L72 46 Z" fill="#7a5530" stroke="#5a3d20" stroke-width="3" stroke-linejoin="round"/></g>
+            <circle cx="176" cy="126" r="6" fill="#5a3d20"/>
+            <ellipse class="eye" cx="88" cy="112" rx="5.5" ry="7.5" fill="#1b2340"/>
+            <ellipse class="eye" cx="110" cy="108" rx="5.5" ry="7.5" fill="#1b2340"/>
+            <circle cx="90" cy="109" r="2" fill="#fff"/><circle cx="112" cy="105" r="2" fill="#fff"/>
+            <ellipse cx="76" cy="126" rx="8" ry="5" fill="var(--pink)" opacity=".8"/>
+            <ellipse cx="124" cy="120" rx="8" ry="5" fill="var(--pink)" opacity=".8"/>
+            <path d="M91 126 Q100 138 112 124" fill="none" stroke="#1b2340" stroke-width="4" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </button>
+      <div>
+        <h1>man<em>anas</em></h1>
+        <p class="tag">One plugin for the way we work. Skills, agents and a safety hook, all under one name.</p>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <div class="term" aria-live="off">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <div class="cmd" id="cmd">$ /mananas:grill-me</div>
+      <div class="out" id="tout">Interviews you hard about a plan until the weak spots show.</div>
+    </div>
+
+    <section class="install">
+      <h2>Get it in two lines</h2>
+      <div class="copyline"><code id="i1">claude plugin marketplace add &lt;your-repo-url&gt;</code><button class="btn" data-copy-id="i1">Copy</button></div>
+      <div class="copyline"><code id="i2">claude plugin install mananas@mananas</code><button class="btn" data-copy-id="i2">Copy</button></div>
+      <p class="fine">Then restart Claude Code and type <b>/mananas:</b> to see everything. A few skills need a login or a host first; the install guide lists them.</p>
+    </section>
+
+    <div class="bar">
+      <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+      <input class="search" id="q" type="search" placeholder="Search…" aria-label="Search skills and agents">
+    </div>
+    <p class="blurb" id="blurb"></p>
+    <div class="grid" id="grid"></div>
+
+    <section class="fresh">
+      <h2>It stays fresh on its own</h2>
+      <p class="blurb" style="margin:0">Most skills are copies of public projects. Every 30 days a script checks the originals and prepares what changed.</p>
+      <div class="steps">
+        <div class="step"><b><span class="dot"></span>Check</b>Downloads each source repo.</div>
+        <div class="step"><b><span class="dot"></span>Compare</b>Diffs it against our copy.</div>
+        <div class="step"><b><span class="dot"></span>Review</b>A person reads the change.</div>
+        <div class="step"><b><span class="dot"></span>Merge</b>Everyone gets the update.</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ OTHERS TAB ============ -->
+  <div id="p-others" role="tabpanel" aria-labelledby="t-others" hidden>
+    <section class="hero" style="grid-template-columns:1fr">
+      <div>
+        <h1>Friends of <em>mananas</em></h1>
+        <p class="tag">Nine more plugins live in the same marketplace. They stay separate because they run their own hooks or draw their own screens.</p>
+      </div>
+    </section>
+    <div class="grid" id="ogrid"></div>
+    <p class="fine" style="margin-top:14px">Install any of them the same way, for example <b>claude plugin install caveman@mananas</b>. Tap a card to copy its command.</p>
+  </div>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+// [name, category, trigger("auto" = Claude picks it, "manual" = you type it), one-liner]
+const CATS=[
+ ["all","Everything","Tap any card to copy its command."],
+ ["think","Think & plan","Pressure-test an idea, shape it, then turn it into specs and tickets."],
+ ["explain","Explain it to me","Plain-language answers about the code and the chat."],
+ ["build","Build & write","Test-first, research, pull requests, and writing for agents."],
+ ["egm","Design docs (EGM)","Draft a design, then let fresh-eyed reviewers pick it apart."],
+ ["founder","Founder pack","Test a business idea from first doubt to a written plan."],
+ ["files","Docs & files","Word, PDF, slides, sheets and brand-true design."],
+ ["ops","Ops & tools","Airflow, GitLab, Kafka and reverse engineering."],
+ ["make","Make & show","Turn a project into a launch video."],
+ ["agents","Agents","Specialists Claude hands work to."]
+];
+const S=[
+ ["grilling","think","auto","The grilling method: stress-test a plan with relentless questions."],
+ ["grill-me","think","manual","Start a hard interview on a plan or design."],
+ ["grill-with-docs","think","manual","Same interview, but it writes decisions and a glossary as it goes."],
+ ["domain-modeling","think","auto","Sharpen terms, the glossary and design decisions."],
+ ["to-spec","think","manual","Turn this conversation into a spec on the tracker."],
+ ["to-tickets","think","manual","Split a plan into tickets with blocking links."],
+ ["to-questionnaire","think","manual","Turn a decision you can't make into questions for someone else."],
+ ["setup-matt-pocock-skills","think","manual","One-time setup of a repo's tracker, labels and doc layout."],
+ ["bro","explain","manual","Say the last message again, in plain words."],
+ ["how","explain","manual","How does this work? Code walkthroughs before you change something."],
+ ["why","explain","manual","Why was it built this way? Rationale, regressions, with sources."],
+ ["ketchup","explain","manual","Catch me up on what changed and what is waiting on me."],
+ ["in-your-own-words","explain","manual","Claude restates your goal to prove it understood."],
+ ["tdd","build","auto","Test-driven development, red then green then refactor."],
+ ["research","build","auto","Research from primary sources and save it as Markdown."],
+ ["pr","build","auto","Write a clear pull request body."],
+ ["writing-for-agents","build","auto","Write skills and CLAUDE.md files that agents follow."],
+ ["skill-creator","build","auto","Create, test and tune your own skills."],
+ ["egm-brainstorm","egm","manual","Step 1: turn a half-formed idea into a brief."],
+ ["egm-draft","egm","manual","Step 2: draft the design document section by section."],
+ ["egm-review","egm","manual","Fresh-context reviewers check the design in five phases."],
+ ["egm-review-loop","egm","manual","Automated review rounds against document standards."],
+ ["egm-resolve","egm","manual","Apply the reviewers' fixes, with choices at each gate."],
+ ["egm-drift-report","egm","manual","Do the design docs and the code still agree?"],
+ ["egm-lite","egm","manual","The five-step short version for small changes."],
+ ["egm-bootstrap","egm","manual","Write README files across a folder tree."],
+ ["founder-board","founder","auto","A three-member board scores your idea and votes."],
+ ["founder-competitors","founder","auto","Who else is out there, and where is the gap?"],
+ ["founder-consumer","founder","auto","A simulated panel of buyers: who buys, who passes, why."],
+ ["founder-pricing","founder","auto","The price range buyers will really pay."],
+ ["founder-offer","founder","auto","Build an offer people struggle to refuse."],
+ ["founder-cfo","founder","auto","Unit economics, break-even and cash needed."],
+ ["founder-marketing","founder","auto","Positioning, channels and a 30-day campaign."],
+ ["founder-brand","founder","auto","Name, voice, tagline and a look brief."],
+ ["founder-ops","founder","auto","How the business runs on day one."],
+ ["founder-launch","founder","auto","A dated launch plan with a cheap test first."],
+ ["founder-plan","founder","auto","Everything compiled into one plan with a computed verdict."],
+ ["docs","files","auto","Make and edit shareable docs."],
+ ["docx","files","auto","Create and edit Word files."],
+ ["pdf","files","auto","Read, merge, split, fill and create PDFs."],
+ ["pptx","files","auto","Create and edit PowerPoint files."],
+ ["xlsx","files","auto","Create and edit spreadsheets."],
+ ["google-workspace","files","auto","Change Google Docs, Sheets and Slides."],
+ ["designcritique","files","auto","Critique and compare UI screens and flows."],
+ ["design-md","files","manual","Restyle a UI to match one of 84 known brands."],
+ ["import-memory","files","auto","Bring in memories from another assistant."],
+ ["morning","files","auto","Render a morning brief, or schedule it."],
+ ["airflow","ops","auto","Read-only Airflow: DAGs, runs, task logs, pools, errors."],
+ ["gitlab","ops","auto","Merge requests, issues and pipelines through glab."],
+ ["kafka-watch","ops","auto","Peek at a Kafka topic with a bounded, cleaned-up consumer."],
+ ["reverse-engineer-anything","ops","auto","Explain an app or firmware from what ships."],
+ ["brag","make","auto","Turn a project into a short launch video."],
+ ["brag-slim","make","auto","The one-file version of brag."]
+];
+const A=[
+ ["blast-radius","Before a change: what depends on it and what could break."],
+ ["event-trace","Follow a tracking event and name the stage where it gets lost."],
+ ["code-reviewer","Review code against the project's own rules."],
+ ["code-simplifier","Simplify changed code, keep behaviour."],
+ ["comment-analyzer","Spot comments that are wrong or stale."],
+ ["pr-test-analyzer","Do the tests cover what the PR changes?"],
+ ["silent-failure-hunter","Find swallowed errors and bad fallbacks."],
+ ["type-design-analyzer","Rate how well a type protects its rules."],
+ ["egm-* (10 agents)","The fresh-eyed reviewers the EGM skills call."]
+];
+const EXTRA=[
+ ["/mananas:review-pr","agents","manual","Runs the review agents on a pull request."],
+ ["kafka-guard (hook)","agents","auto","Stops a Kafka consumer that has no name or limit."]
+];
+const O=[
+ ["caveman","Replies in a few short words. Saves tokens, keeps the facts.","text"],
+ ["ponytail","A lazy senior dev: the smallest change that fully works, plus audits.","code"],
+ ["remember","Saves the session so the next one starts where you stopped.","memory"],
+ ["datadog","Query logs, metrics and traces from the chat.","observability"],
+ ["prismantis","Colourful tables, diagrams and code in every reply.","screen"],
+ ["flightdeck","A live dashboard of what the agent is doing.","screen"],
+ ["filetree","A file tree that shows what Claude is touching.","screen"],
+ ["image-view","Thumbnails of the images you paste.","screen"],
+ ["prompt-rail","A rail of your prompts. Hover to read, click to jump.","screen"]
+];
+
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let cat="all", term="", toastT;
+
+// stats
+$("#stats").innerHTML=[[S.length,"skills"],[18,"agents"],[1,"command"],[1,"safety hook"]].map((s,i)=>
+  `<div class="stat pop" style="animation-delay:${i*90}ms"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+
+// cards
+function items(){
+  const out=[];
+  for(const s of S)out.push({n:s[0],cat:s[1],trig:s[2],d:s[3],cmd:"/mananas:"+s[0],kind:"skill"});
+  for(const a of A)out.push({n:a[0],cat:"agents",trig:"auto",d:a[1],cmd:a[0].startsWith("egm-")?"mananas:egm-design":"mananas:"+a[0],kind:"agent"});
+  for(const e of EXTRA)out.push({n:e[0],cat:e[1],trig:e[2],d:e[3],cmd:e[0].startsWith("/")?e[0]:"kafka-guard",kind:e[0].includes("hook")?"hook":"command"});
+  return out;
+}
+const ALL=items();
+function counts(){const c={};for(const i of ALL){c[i.cat]=(c[i.cat]||0)+1;}c.all=ALL.length;return c;}
+function chips(){
+  const c=counts();
+  $("#chips").innerHTML=CATS.map(k=>`<button class="chip" data-cat="${k[0]}" aria-pressed="${k[0]===cat}">${esc(k[1])}<small>${c[k[0]]||0}</small></button>`).join("");
+  $("#blurb").textContent=(CATS.find(k=>k[0]===cat)||CATS[0])[2];
+}
+function grid(){
+  const t=term.toLowerCase();
+  const list=ALL.filter(i=>(cat==="all"||i.cat===cat)&&(!t||(i.n+" "+i.d).toLowerCase().includes(t)));
+  $("#grid").innerHTML=list.length?list.map((i,k)=>
+    `<button class="card" style="--i:${Math.min(k,20)}" data-cmd="${esc(i.cmd)}" aria-label="${esc(i.n)}: ${esc(i.d)}. Tap to copy ${esc(i.cmd)}"><span class="hint">tap to copy</span><span class="n">${esc(i.kind==="skill"?"mananas:"+i.n:i.n)}</span><p>${esc(i.d)}</p><span class="badges"><span class="b">${i.kind}</span>${i.trig==="manual"?'<span class="b m">you call it</span>':'<span class="b">Claude picks it</span>'}</span></button>`).join("")
+    :`<p class="empty">Nothing here for "${esc(term)}". Try a shorter word.</p>`;
+}
+function others(){
+  $("#ogrid").innerHTML=O.map((o,k)=>
+    `<button class="card" style="--i:${k}" data-cmd="claude plugin install ${o[0]}@mananas" aria-label="${esc(o[0])}: ${esc(o[1])}. Tap to copy its install command"><span class="hint">tap to copy</span><span class="n">${esc(o[0])}</span><p>${esc(o[1])}</p><span class="badges"><span class="b">plugin</span><span class="b m">${esc(o[2])}</span></span></button>`).join("");
+}
+
+// copy + toast
+function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,1800);}
+function copy(text,el){
+  const done=()=>{toast("Copied  "+text);if(el){el.classList.remove("copied");void el.offsetWidth;el.classList.add("copied");}};
+  const fail=()=>toast("Could not copy. Select it: "+text);
+  try{navigator.clipboard.writeText(text).then(done,fail);}catch(e){fail();}
+}
+document.addEventListener("click",e=>{
+  const card=e.target.closest(".card[data-cmd]");if(card){copy(card.dataset.cmd,card);return;}
+  const b=e.target.closest("[data-copy-id]");if(b){copy(document.getElementById(b.dataset.copyId).textContent,null);return;}
+  const ch=e.target.closest(".chip");if(ch){cat=ch.dataset.cat;chips();grid();return;}
+  const tb=e.target.closest(".tab");if(tb){show(tb.dataset.tab);return;}
+});
+$("#q").addEventListener("input",e=>{term=e.target.value.trim();grid();});
+
+// tabs, routed on the hash
+function show(id){
+  for(const t of document.querySelectorAll(".tab"))t.setAttribute("aria-selected",t.dataset.tab===id);
+  $("#p-mananas").hidden=id!=="mananas";$("#p-others").hidden=id!=="others";
+  try{history.replaceState(null,"","#"+id);}catch(e){}
+}
+addEventListener("hashchange",()=>show(location.hash==="#others"?"others":"mananas"));
+
+// banana mascot
+const LINES=["Ouch! Peel me gently","Going bananas?","Manas + bananas","Try /mananas:grill-me","53 skills, zero fuss","Top banana","Poke me again"];
+let li=0,sayT;
+$("#fruit").addEventListener("click",()=>{
+  const f=$("#fruit"),s=$("#say");f.classList.remove("shake");void f.offsetWidth;f.classList.add("shake");
+  s.textContent=LINES[li++%LINES.length];s.hidden=false;clearTimeout(sayT);sayT=setTimeout(()=>s.hidden=true,1600);
+});
+
+// live terminal: first line is already in the HTML, so the page is complete before this runs
+const DEMO=[
+ ["/mananas:grill-me","Interviews you hard about a plan until the weak spots show."],
+ ["/mananas:founder-board","Three board members score your idea and vote fund, fund with conditions, or pass."],
+ ["/mananas:why","Explains why the code is the way it is, with sources."],
+ ["/mananas:egm-review","Fresh-eyed reviewers check a design document from five angles."],
+ ["/mananas:ketchup","Catches you up on what changed while you were away."],
+ ["/mananas:gitlab","Reads a merge request, its diff and its pipeline."]
+];
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  let d=0;
+  const cmd=$("#cmd"),out=$("#tout");
+  const type=(txt,i=0)=>{cmd.textContent="$ "+txt.slice(0,i);if(i<txt.length)setTimeout(()=>type(txt,i+1),55);else{out.textContent=DEMO[d][1];setTimeout(next,3200);}};
+  const next=()=>{d=(d+1)%DEMO.length;out.textContent="";type(DEMO[d][0]);};
+  setTimeout(next,3200);
+}
+
+chips();grid();others();
+show(location.hash==="#others"?"others":"mananas");
+</script>
+
+</html>

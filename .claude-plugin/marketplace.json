@@ -1,0 +1,49 @@
+{
+  "name": "mananas",
+  "owner": {
+    "name": "mananas"
+  },
+  "plugins": [
+    {
+      "name": "mananas",
+      "source": "./plugins/mananas",
+      "description": "Skills for the DE workspace: engineering workflow, GitLab, Airflow, Kafka."
+    },
+    {
+      "name": "caveman",
+      "source": "./plugins/caveman"
+    },
+    {
+      "name": "ponytail",
+      "source": "./plugins/ponytail"
+    },
+    {
+      "name": "remember",
+      "source": "./plugins/remember"
+    },
+    {
+      "name": "datadog",
+      "source": "./plugins/datadog"
+    },
+    {
+      "name": "prismantis",
+      "source": "./plugins/prismantis"
+    },
+    {
+      "name": "flightdeck",
+      "source": "./plugins/flightdeck"
+    },
+    {
+      "name": "filetree",
+      "source": "./plugins/filetree"
+    },
+    {
+      "name": "image-view",
+      "source": "./plugins/image-view"
+    },
+    {
+      "name": "prompt-rail",
+      "source": "./plugins/prompt-rail"
+    }
+  ]
+}

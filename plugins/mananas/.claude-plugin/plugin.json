@@ -1,0 +1,36 @@
+{
+  "name": "mananas",
+  "version": "0.3.0",
+  "description": "Our own skills, agents and Kafka safety hook for the DE workspace, plus curated copies of third-party skills.",
+  "agents": [
+    "./agents/blast-radius.md",
+    "./agents/event-trace.md",
+    "./vendor/egm/claude-agents/bootstrap_orchestrator.md",
+    "./vendor/egm/claude-agents/codebase_details.md",
+    "./vendor/egm/claude-agents/comprehension.md",
+    "./vendor/egm/claude-agents/design_critic.md",
+    "./vendor/egm/claude-agents/implementation_readiness.md",
+    "./vendor/egm/claude-agents/inventive_catalyst.md",
+    "./vendor/egm/claude-agents/structural.md",
+    "./vendor/egm/claude-agents/style.md",
+    "./vendor/egm/claude-agents/synthesizer.md",
+    "./vendor/egm/claude-agents/zoom_out.md",
+    "./vendor/pr-review-toolkit/agents/code-reviewer.md",
+    "./vendor/pr-review-toolkit/agents/code-simplifier.md",
+    "./vendor/pr-review-toolkit/agents/comment-analyzer.md",
+    "./vendor/pr-review-toolkit/agents/pr-test-analyzer.md",
+    "./vendor/pr-review-toolkit/agents/silent-failure-hunter.md",
+    "./vendor/pr-review-toolkit/agents/type-design-analyzer.md"
+  ],
+  "commands": [
+    "./vendor/pr-review-toolkit/commands/review-pr.md"
+  ],
+  "lspServers": {
+    "gopls": {
+      "command": "gopls",
+      "extensionToLanguage": {
+        ".go": "go"
+      }
+    }
+  }
+}
