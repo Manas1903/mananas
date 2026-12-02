@@ -3,7 +3,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["httpx", "python-dotenv", "pendulum"]
 # ///
-"""Read-only Airflow CLI for Shaadi prod & stage instances.
+"""Read-only Airflow CLI for prod & stage instances.
 
 Session auth (CSRF + form login) — the only auth backend enabled on these
 instances; ``/api/v1`` rejects basic auth with 401 and no WWW-Authenticate.
@@ -475,7 +475,7 @@ def cmd_errors(af: Airflow, args: argparse.Namespace) -> None:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="airflow.py",
-        description="Read-only Airflow CLI for Shaadi prod & stage (session auth).",
+        description="Read-only Airflow CLI for prod & stage (session auth).",
     )
     subs = parser.add_subparsers(dest="command", required=True)
 

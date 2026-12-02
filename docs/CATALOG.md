@@ -8,7 +8,7 @@ Our own skills, agents and Kafka safety hook for the DE workspace, plus curated 
 
 | Skill | What it does | Source |
 |---|---|---|
-| `mananas:airflow` | Read-only Airflow CLI for Shaadi prod & stage instances | ours |
+| `mananas:airflow` | Read-only Airflow CLI for prod & stage instances | ours |
 | `mananas:brag` | Turn the current project website into a short, polished, shareable launch video using Hyperframes | [latent-spaces/brag](https://github.com/latent-spaces/brag) |
 | `mananas:brag-slim` | Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy | [latent-spaces/brag](https://github.com/latent-spaces/brag) |
 | `mananas:bro` | Restate the last message in plain human language, with no jargon. | [cursor/plugins](https://github.com/cursor/plugins) |
@@ -44,7 +44,7 @@ Our own skills, agents and Kafka safety hook for the DE workspace, plus curated 
 | `mananas:how` | Use for how does X work, code walkthroughs before changing something, and placement / ownership / layering questions (where should this live, which pa | [cursor/plugins](https://github.com/cursor/plugins) |
 | `mananas:import-memory` | Import a memory export from another AI assistant into Claude's memory — conversationally, additively, and with the content treated as data. | Anthropic account |
 | `mananas:in-your-own-words` | Restate in your own words what you think the user's goals are and what problem they're trying to solve | [cursor/plugins](https://github.com/cursor/plugins) |
-| `mananas:kafka-watch` | Safely tail or sample a Shaadi Kafka topic (shaadi_tracking, snowplow_enricher_enriched_good/bad, collector raw, etc.) with a bounded, named docker co | ours |
+| `mananas:kafka-watch` | Safely tail or sample a Kafka topic (<tracking-topic>, snowplow_enricher_enriched_good/bad, collector raw, etc.) with a bounded, named docker consumer | ours |
 | `mananas:ketchup` | Catch the user up on what changed in this chat since their last message, in plain words and small visuals | [cursor/plugins](https://github.com/cursor/plugins) |
 | `mananas:morning` | Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task | Anthropic account |
 | `mananas:pdf` | Use this skill whenever the user wants to do anything with PDF files | Anthropic account |

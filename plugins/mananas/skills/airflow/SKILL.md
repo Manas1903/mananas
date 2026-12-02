@@ -1,7 +1,7 @@
 ---
 name: airflow
 description: |
-  Read-only Airflow CLI for Shaadi prod & stage instances.
+  Read-only Airflow CLI for prod & stage instances.
   List DAGs, inspect runs with ordering, fetch task logs across retries,
   check pools, view import errors. Paginates all list endpoints.
   Session auth (CSRF + login). No mutations allowed.
@@ -35,7 +35,7 @@ invocable: true
 argument-hint: "[command] [args...]"
 ---
 
-# /mananas:airflow — Shaadi Airflow CLI
+# /mananas:airflow — Airflow CLI
 
 Script:  `${CLAUDE_PLUGIN_ROOT}/skills/airflow/airflow.py`
 Env:     `~/.config/af/.env`
@@ -217,16 +217,16 @@ af tasks list --dag-id my_dag --run-id scheduled__2025-06-01T00:00:00+00:00 --en
 
 ```bash
 # 1. find latest failed run
-af runs list --dag-id populatesangamengagementdailyagg_reporting_dag --state failed --env prod --limit 1 --table
+af runs list --dag-id <example_reporting_dag> --state failed --env prod --limit 1 --table
 
 # 2. list failed tasks (see try count)
-af tasks list --dag-id populatesangamengagementdailyagg_reporting_dag --run-id scheduled__2026-07-08T22:06:00+00:00 --env prod --state failed --table
+af tasks list --dag-id <example_reporting_dag> --run-id scheduled__2026-07-08T22:06:00+00:00 --env prod --state failed --table
 
 # 3. get latest try log
-af tasks log --dag-id populatesangamengagementdailyagg_reporting_dag --run-id scheduled__2026-07-08T22:06:00+00:00 --task-id my_task --env prod
+af tasks log --dag-id <example_reporting_dag> --run-id scheduled__2026-07-08T22:06:00+00:00 --task-id my_task --env prod
 
 # 4. if retried, see all attempts
-af tasks log --dag-id populatesangamengagementdailyagg_reporting_dag --run-id scheduled__2026-07-08T22:06:00+00:00 --task-id my_task --env prod --all-tries
+af tasks log --dag-id <example_reporting_dag> --run-id scheduled__2026-07-08T22:06:00+00:00 --task-id my_task --env prod --all-tries
 ```
 
 ### Fetch all DAGs
@@ -284,4 +284,4 @@ af errors show --id 2017 --env prod
 - **Retries**: table shows `try_number/max_tries`. `--all-tries` fetches all attempt logs.
 - **Pagination**: `--all` auto-paginates all list endpoints. Use `--limit N` to cap per page.
 - **Session**: each command re-authenticates. Session expires after inactivity.
-- **Tags**: comma-separated values (e.g. `--tag analytics,shaadi`).
+- **Tags**: comma-separated values (e.g. `--tag analytics,reporting`).

@@ -1,6 +1,6 @@
 ---
 name: kafka-watch
-description: Safely tail or sample a Shaadi Kafka topic (shaadi_tracking, snowplow_enricher_enriched_good/bad, collector raw, etc.) with a bounded, named docker consumer and clean it up after. Use when the user says "watch topic", "tail kafka", "is event X on the topic", "sample enriched_bad", "check bad events for X", or any Kafka console-consumer/kcat need.
+description: Safely tail or sample a Kafka topic (<tracking-topic>, snowplow_enricher_enriched_good/bad, collector raw, etc.) with a bounded, named docker consumer and clean it up after. Use when the user says "watch topic", "tail kafka", "is event X on the topic", "sample enriched_bad", "check bad events for X", or any Kafka console-consumer/kcat need.
 argument-hint: "<topic> [grep pattern] [prod|stage]"
 ---
 
@@ -15,7 +15,7 @@ Bounded, named, cleaned-up Kafka consumers. Guard hook `~/.claude/hooks/kafka-gu
 | prod | data-flux prod EC2 (needed; ssh via your own alias) | `<prod-kafka-broker>:9092` | `apache/kafka:3.9.0` |
 | stage | stage EC2 (needed; ssh via your own alias) | `<staging-kafka-broker>:9092` | `edenhill/kcat:1.7.1` or `apache/kafka:3.9.0` |
 
-Never use the Nova host (small disk; a stray consumer once filled it). Sangam topics: out of scope, ask the user.
+Never use `<small-disk-host>` (small disk; a stray consumer once filled it). `<other-product>` topics: out of scope, ask the user.
 
 ## Prod: console consumer (grep for an event)
 
@@ -28,7 +28,7 @@ docker run --rm -t --name watch_<short> --log-driver none apache/kafka:3.9.0 \
 ```
 
 - `--log-driver none`: nothing written to the host's docker log (disk safety).
-- `--max-messages` sized to volume: `shaadi_tracking` ~14K msg/s, `enriched_bad` ~1K msg/s. 1-2M messages = a few minutes. Up to 20M only with a clear reason.
+- `--max-messages` sized to volume: `<tracking-topic>` ~14K msg/s, `enriched_bad` ~1K msg/s. 1-2M messages = a few minutes. Up to 20M only with a clear reason.
 - `-m <hits>` on grep stops early once enough matches are seen; the consumer then exits on broken pipe.
 - Starts at latest offset. For "did it arrive earlier", use `--from-beginning` only on low-volume topics; else rely on S3/ES instead.
 

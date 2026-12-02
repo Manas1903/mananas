@@ -6,7 +6,7 @@ argument-hint: "<mr|issue|ci|api> [project path or id]"
 
 # gitlab
 
-Use `glab` (logged in as manas.k on gitlab.com; `glab auth status` shows a harmless "Invalid token" warning, ignore it). Add `-R group/project` outside a clone.
+Use `glab` (logged in as `<username>` on gitlab.com; `glab auth status` shows a harmless "Invalid token" warning, ignore it). Add `-R group/project` outside a clone.
 
 ## Merge requests
 
